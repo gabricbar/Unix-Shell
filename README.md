@@ -48,4 +48,4 @@ This is the original academic implementation, not a production-ready shell. Comp
 
 ## Academic context and credits
 
-Marmara University — Unix systems programming coursework. This was a collaborative academic assignment; the source is preserved as submitted. The repository documentation does not imply sole authorship or a new implementation.
+Marmara University — Unix Systems Programming coursework. This was a collaborative academic assignment; the source is preserved as submitted. The repository documentation does not imply sole authorship or a new implementation.
